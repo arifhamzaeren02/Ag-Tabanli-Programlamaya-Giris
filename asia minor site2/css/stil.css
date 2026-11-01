@@ -1,0 +1,107 @@
+:root {
+  --ana-renk: #7DA2C8;     
+  --arka-plan: #F4F7FA;   
+  --vurgu-renk: #C74A7C;   
+  --metin-renk: #2C3E50;
+  --kenar: #D0D5DD;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--arka-plan);
+  color: var(--metin-renk);
+  margin: 0; 
+}
+
+main {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 24px;
+  background-color: white;
+  border: 1px solid var(--kenar);
+  border-radius: 12px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  background-color: var(--ana-renk);
+}
+
+nav {
+  margin-left: auto; 
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  list-style: none; 
+}
+
+nav a {
+  display: block;
+  padding: 8px 14px;
+  color: white;
+  text-decoration: none; 
+  border-radius: 6px;
+}
+
+nav a:hover, nav a.aktif {
+  background-color: var(--vurgu-renk);
+  color: white;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px; 
+  border: 1px solid var(--kenar);
+  border-radius: 6px;
+}
+
+button[type="submit"] {
+  padding: 10px 20px;
+  background-color: var(--vurgu-renk);
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--ana-renk);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column; 
+    align-items: flex-start; 
+  }
+  
+  nav {
+    margin-left: 0;
+    width: 100%; 
+  }
+  
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  
+  main {
+    margin: 12px;
+    padding: 16px;
+  }
+}
