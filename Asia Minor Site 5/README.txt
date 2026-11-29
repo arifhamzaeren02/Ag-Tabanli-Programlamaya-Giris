@@ -1,0 +1,1 @@
+Hafta 5:DOM işlemleri, tıklama olayları, sayaç ve parça atama eklendi.

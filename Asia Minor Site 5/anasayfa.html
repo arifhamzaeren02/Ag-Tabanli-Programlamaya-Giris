@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asia Minor</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script src="js/uygulama.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="logo.avif" alt="Logo" width="50">
+        <img src="asia_yazi3.PNG" alt="yazi" width="165">
+
+        <nav>
+            <ul>
+                <li><a href="anasayfa.html" class="aktif">Ana Sayfa</a></li>
+                <li><a href="ahakkimizda.html">Hakkımızda</a></li>
+                <li><a href="albumler.html">Albümler</a></li>
+                <li><a href="konserler.html">Konserler</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="anasayfa-giris">
+            <h1>Asia Minor</h1>
+            <p id="tanitimYazisi">Asia Minor resmi web sitesine hoş geldiniz.</p>
+            <button id="yaziDegistir">Kısa Bilgiyi Göster</button>
+        </section>
+
+        <section id="dinleme-sayaci">
+            <hr>
+            <h2>Günlük Dinleme Sayacı</h2>
+            <p>Bugün Dinlediğiniz Asia Minor Parça Sayısı:</p>
+            <p>
+                <button id="azalt">-</button>
+                <strong id="sayi">0</strong>
+                <button id="artir">+</button>
+                <button id="sifirla">Sıfırla</button>
+            </p>
+            <p id="sayacUyari"></p>
+        </section>
+
+        <section id="favori-parca">
+            <hr>
+            <h2>Favori Parça Sıralaması</h2>
+            <p>
+                <label for="parca1">1. Favori Parçanız:</label><br>
+                <input id="parca1" type="text" placeholder="Örn: Nightwind">
+            </p>
+            <p>
+                <button id="parcaAktar">Aktar / Yer Değiştir</button>
+            </p>
+            <p>
+                <label for="parca2">2. Favori Parçanız:</label><br>
+                <input id="parca2" type="text" placeholder="Örn: Mahzun Gözler">
+            </p>
+            <p id="parcaUyari"></p>
+        </section>
+
+        <section id="fan-mail">
+            <hr>
+            <h2>Bize Ulaşın (Fan Mail)</h2>
+
+            <form id="iletisimFormu">
+                <p>
+                    <label for="adSoyad">Adınız ve Soyadınız:</label><br>
+                    <input type="text" id="adSoyad" name="adSoyad">
+                </p>
+
+                <p>
+                    <label for="eposta">E-posta Adresiniz:</label><br>
+                    <input type="email" id="eposta" name="eposta">
+                </p>
+
+                <p>
+                    <label for="telefon">Telefon Numaranız:</label><br>
+                    <input type="number" id="telefon" name="telefon">
+                </p>
+
+                <p>
+                    <label for="mesaj">Mesajınız:</label><br>
+                    <textarea name="mesaj" id="mesaj" rows="5" cols="40"></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Mesajı Gönder</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 Asia Minor. Tüm hakları saklıdır.</p>
+    </footer>
+</body>
+</html>
